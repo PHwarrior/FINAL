@@ -50,10 +50,8 @@ abstract class Characterss {
 
     public abstract void useSkill(Characterss target, Scanner in);
 
-    //public void showStatus() {
-        //System.out.printf("%s — HP: %d/%d | MP: %d/%d | SP: %d/%d%n", name, hp, maxHP, mp, maxMP, sp, maxSP);
-    //}
     public void showStatus() {
     System.out.println(name + " — HP: " + hp + "/" + maxHP + " | MP: " + mp + "/" + maxMP + " | SP: " + sp + "/" + maxSP);
     }
+
 }
